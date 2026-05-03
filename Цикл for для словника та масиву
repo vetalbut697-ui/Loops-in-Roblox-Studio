@@ -1,0 +1,27 @@
+--Для масивів ipairs, для словників pairs
+local fruits = {
+	'Apple',
+	'Orange',
+	'Banana',
+	'Grapes',
+	'Pineapple',
+	'Watermelon',
+	'Peach',
+	'Pear',
+}
+for index, name in ipairs(fruits) do--Цикл для масиву, index - номер елемента, name - сам елемент
+	print('Фуркт номер '..index..' називається '..name)
+end
+local kilkist = {
+	Apple=10,
+	Orange=12,
+	Banana=9,
+	Grapes=13,
+	Pineapple=5,
+	Watermelon=2,
+	Peach=15,
+	Pear=3,
+}
+for index, chislo in pairs(kilkist) do--Цикл для словника, index - саме назва змінної, chislo - його значення
+	print('Фуркт '..index..' є у кількості '..chislo..'')
+end
